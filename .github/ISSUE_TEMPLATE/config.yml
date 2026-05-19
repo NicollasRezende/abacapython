@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Documentação da AbacatePay (API)
+    url: https://docs.abacatepay.com
+    about: Para dúvidas sobre a API, consulte a documentação oficial da AbacatePay.
+  - name: 💬 Suporte oficial AbacatePay
+    url: https://abacatepay.com
+    about: Para dúvidas sobre o gateway, conta, pagamentos, contate o time da AbacatePay.

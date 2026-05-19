@@ -1,0 +1,92 @@
+site_name: abacapython
+site_description: SDK Python não-oficial para o gateway AbacatePay
+site_url: https://nicollasrezende.github.io/abacapython/
+repo_url: https://github.com/nicollasrezende/abacapython
+repo_name: nicollasrezende/abacapython
+edit_uri: edit/main/docs/
+copyright: >
+  &copy; 2026 abacapython —
+  Gateway de pagamentos: <a href="https://abacatepay.com" target="_blank">AbacatePay</a>.
+  Esta biblioteca é não-oficial e mantida pela comunidade.
+
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+  - mkdocstrings:
+      default_handler: python
+      handlers:
+        python:
+          options:
+            show_root_heading: true
+            show_signature_annotations: true
+            show_source: false
+            docstring_style: google
+            members_order: source
+            separate_signature: true
+            line_length: 80
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Início: index.md
+  - Começando:
+      - guides/quickstart.md
+      - guides/autenticacao.md
+      - guides/erros-e-retries.md
+  - Guias:
+      - guides/checkout.md
+      - guides/pix-transparente.md
+      - guides/assinaturas.md
+      - guides/webhooks.md
+      - guides/async.md
+  - Referência da API:
+      - reference/client.md
+      - reference/resources.md
+      - reference/models.md
+      - reference/exceptions.md
+      - reference/webhooks.md
+  - Contribuindo: contributing.md
+  - Créditos: credits.md

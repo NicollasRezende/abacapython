@@ -1,0 +1,24 @@
+name: 💡 Feature request
+description: Sugerir uma nova feature, suporte a um endpoint novo, etc.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema / motivação
+      description: O que está difícil de fazer hoje? Por quê?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solucao
+    attributes:
+      label: Solução proposta
+      description: Como você imagina a API?
+      render: python
+
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas

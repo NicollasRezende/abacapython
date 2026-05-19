@@ -1,0 +1,58 @@
+name: 🐛 Bug Report
+description: Algo está quebrando ou se comportando de forma inesperada.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar! Para reproduzirmos rápido, preencha o máximo de campos possível.
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição
+      description: O que aconteceu e o que você esperava que acontecesse?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      description: Idealmente, um snippet mínimo que reproduz o problema.
+      render: python
+    validations:
+      required: true
+
+  - type: input
+    id: versao_abacapython
+    attributes:
+      label: Versão da abacapython
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: versao_python
+    attributes:
+      label: Versão do Python
+      placeholder: "3.12"
+    validations:
+      required: true
+
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Traceback (se aplicável)
+      render: shell
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmações
+      options:
+        - label: Estou usando a versão mais recente da abacapython.
+          required: true
+        - label: Verifiquei que não há issue semelhante já aberta.
+          required: true
